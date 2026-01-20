@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo - Delete</title>
+</head>
+<body>
+    <h1>Delete Task</h1>
+
+    <div>
+        <h2>Are you sure u want to delete
+            <span>"{{task.title}}"</span>
+        </h2>
+    </div>
+
+    <form action="" method="post">
+        {%csrf_token%}
+        <button type="submit">Yes,delete</button>
+        <a href="{% url 'home'%}">cancel</a>
+    </form>
+</body>
+</html>
